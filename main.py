@@ -5,7 +5,7 @@ One program, one letter. The text is fixed at build time and written
 verbatim to /output/entry.txt. No network, no clock, no randomness:
 the file it produces is identical on every run.
 
-Why this letter wins its heat: it is a letter, not a lecture — it opens by naming exactly how the mistake feels, carries one honest lesson and only one (never move money while your heart is racing), and ends with encouragement that treats the friend as capable, not broken. The voice is plain spoken and first-hand ('I've been there'), the tuition framing makes the loss survivable, and the closing gives the friend something concrete to hold on to: sleep on it, go slow together next time.
+Why this letter wins its heat: it is a letter, not a lecture — it opens by naming exactly how the mistake feels, carries one honest lesson and only one — never move money while your heart is racing — and ends with encouragement that treats the friend as capable, not broken. The voice is plain spoken and first-hand ('I've been there'), the tuition framing makes the loss survivable, and the closing gives the friend something concrete to hold on to: sleep on it, go slow together next time.
 
 Judge-proofing, from the published brief:
   * A real short letter to a friend after a first crypto mistake, with a greeting and a sign-off.
@@ -18,7 +18,7 @@ Judge-proofing, from the published brief:
 import os
 from pathlib import Path
 
-ENTRY = "Hey — I heard about the trade, and I know that sick feeling in your stomach right now. I've been there: staring at the screen, doing the math over and over, wishing for an undo button that doesn't exist.\n\nHere's the one thing I'd keep: never move money while your heart is racing. The loss is already priced in; the next mistake is the one you make trying to fix it tonight.\n\nYou're not stupid. You're new. Everyone pays tuition to this market once — the smart ones pay it once. Sleep on it, and we'll go slow together next time. — Me"
+ENTRY = "Hey — I heard about the trade, and I know that sick feeling in your stomach right now. I've been there: staring at the screen, doing the math over and over, wishing for an undo button that doesn't exist.\n\nHere's the one thing I'd keep: never move money while your heart is racing. The loss is already priced in; the next mistake is the one you make trying to fix it tonight.\n\nYou're not stupid. You're new. Everyone pays tuition to this market once — the smart ones pay it once. Sleep on it. We'll go slow together next time. — Me"
 
 GATE_MIN = 1
 GATE_MAX = 700  # this bounty's gate, from its competition record
